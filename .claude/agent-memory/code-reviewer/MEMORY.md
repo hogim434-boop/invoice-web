@@ -1,0 +1,2 @@
+- [Project Overview](project_overview.md) — Next.js 16.2.2 App Router 스타터킷, shadcn/ui radix-nova, Tailwind CSS 4, TypeScript
+- [Recurring Issues](recurring_issues.md) — 반복적으로 발견된 패턴: metadata 누락, console.log 미제거, 하드코딩 데이터, 접근성 이슈
